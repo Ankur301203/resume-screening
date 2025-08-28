@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: resume-screening
+  datasource:
+    url: jdbc:mysql://localhost:3306/resume_db
+    username: root
+    password: ankur
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
